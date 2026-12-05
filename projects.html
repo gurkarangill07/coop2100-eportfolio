@@ -26,7 +26,7 @@
       <section class="page-intro content-intro">
         <p class="eyebrow">05 · Course Projects</p>
         <h1>Course Projects</h1>
-        <p>Selected course and side projects, with links to the work and the contributions I made.</p>
+        <p>Selected course and side projects, with my contributions, verified results, and reflections on how I can build better software.</p>
       </section>
       <nav class="page-links" aria-label="Projects">
         <a href="#fulltime">Fulltime</a>
@@ -47,6 +47,8 @@
             <li><strong>Result</strong> The prototype recommends fan matches from quiz answers and suggests venues for upcoming fixtures. I checked the venue ranking across 240 sample fixture/profile combinations.</li>
           </ul>
           <p class="contact-links"><a href="https://gurkarangill07.github.io/fulltime/">Try the Fulltime demo</a><a href="https://github.com/gurkarangill07/fulltime/pull/1">Matching pull request</a><a href="https://github.com/gurkarangill07/fulltime/pull/2">Venue recommendations pull request</a></p>
+          <p><strong>Reflection</strong> Building the questionnaire and scoring rules taught me how subjective preferences become design decisions. The 240 sample combinations helped me check venue-ranking behaviour, but they do not establish whether real fans find the recommendations useful. As I pursue software development and AI, I want to validate the assumptions behind a recommendation as carefully as its implementation.</p>
+          <p><strong>What I would improve</strong> Next time, I would test the matching recommendations with real users, ask why they accepted or rejected a match, and use that feedback to revisit the questionnaire and scoring weights. I would compare expected and actual preferences before treating the recommendations as validated.</p>
           <div class="artifact-caption">
             <ul class="competency-tags" aria-label="Lassonde competency tags">
               <li>Problem Analysis</li><li>Use of Engineering Tools</li><li>Individual and Teamwork</li>
@@ -68,6 +70,8 @@
             <li><strong>Result</strong> The tool reached <strong>approximately 500 student users</strong> and gave them a way to monitor availability without repeatedly checking the schedule.</li>
           </ul>
           <p class="contact-links"><a href="https://www.yorkucourseavailabilitynotifier.online/">Open the YorkU Notifier</a><a href="https://github.com/gurkarangill07/YorkU-Course-Availability-Notifier#contributors">Source code and contributor credits</a></p>
+          <p><strong>Reflection</strong> Connecting monitoring, database records, and notification retries taught me to think about the whole path from a seat change to a useful alert. Reaching approximately 500 student users makes reliability and clear communication especially relevant; the user count alone does not demonstrate uptime or notification speed. This project connects my software and data engineering goals to a practical problem students face.</p>
+          <p><strong>What I would improve</strong> I would evaluate scalability with realistic monitoring and queue workloads, test recovery from failed checks and email delivery, and review retry and duplicate-prevention behaviour. I would also ask students to try the sign-in and course-tracking flow so I could improve status messages, error recovery, and the overall user experience.</p>
           <div class="artifact-caption">
             <ul class="competency-tags" aria-label="Lassonde competency tags">
               <li>Problem Analysis</li><li>Use of Engineering Tools</li><li>Individual and Teamwork</li>
@@ -89,6 +93,9 @@
             <li><strong>Result</strong> The team integrated webcam monitoring, a posture dashboard, and a local AI coach into one prototype.</li>
           </ul>
           <p class="contact-links"><a href="https://github.com/OmidRahmanian/AI-Posture-Corrector-and-Analyzer#gurkarangill07">Project source and contribution credits</a></p>
+          <p class="caption">Supporting artifact: the public <a href="https://github.com/OmidRahmanian/AI-Posture-Corrector-and-Analyzer/blob/49d8a7b4041e8c1b915bb7eadeee477c8b4e0742/components/features/stats-dashboard.tsx">dashboard source</a> shows the score display and updating time labels. This source artifact supports the interface description; it is not a measurement of detection accuracy.</p>
+          <p><strong>Reflection</strong> Integrating frontend features with teammates’ APIs taught me that useful AI software depends on clear interfaces between components and understandable feedback for the user. A working dashboard demonstrates integration, while trustworthy posture feedback also requires evaluating the detector. That distinction matters to my interest in responsible AI and software development.</p>
+          <p><strong>What I would improve</strong> I would evaluate detection accuracy under different lighting conditions and camera positions, comparing the detector’s output with consistently labelled examples. I would document missed and incorrect detections, communicate uncertainty in the interface, and use the findings to improve feedback. I would obtain consent before collecting any evaluation images and retain only what the evaluation needs.</p>
           <div class="artifact-caption">
             <ul class="competency-tags" aria-label="Lassonde competency tags">
               <li>Use of Engineering Tools</li><li>Individual and Teamwork</li>
@@ -110,6 +117,8 @@
             <li><strong>Result</strong> Both changes were merged into the team application, allowing users to expand service information and switch the display theme.</li>
           </ul>
           <p class="contact-links"><a href="https://github.com/davecao2k5/LE-EECS1012-FINAL-PROJECT/pull/19">Service details pull request</a><a href="https://github.com/davecao2k5/LE-EECS1012-FINAL-PROJECT/pull/33">Dark mode and layout pull request</a></p>
+          <p><strong>Reflection</strong> Implementing expandable service details and theme changes taught me how small interface decisions affect access to information. Working through shared pull requests also gave me experience fitting my contribution into a team application. This supports my goal of building software that people can understand and use with confidence.</p>
+          <p><strong>What I would improve</strong> I would test the booking flow with people unfamiliar with the interface and use their feedback to simplify confusing steps. I would check keyboard navigation, visible focus, screen-reader labels, and colour contrast in both themes. I would also test invalid input, appointment conflicts, and confirmation states rather than relying only on the intended path through the application.</p>
           <div class="artifact-caption">
             <ul class="competency-tags" aria-label="Lassonde competency tags">
               <li>Use of Engineering Tools</li><li>Individual and Teamwork</li>
@@ -123,7 +132,7 @@
   <footer>
     <p>Gurkaran Singh <span>·</span> COOP 2100 ePortfolio</p>
     <p><a href="mailto:gurkarangill1234@gmail.com">gurkarangill1234@gmail.com</a></p>
-    <p class="muted">Last updated <time datetime="2026-11-28">November 28, 2026</time></p>
+    <p class="muted">Last updated <time datetime="2026-12-04">December 4, 2026</time></p>
   </footer>
 </body>
 </html>
