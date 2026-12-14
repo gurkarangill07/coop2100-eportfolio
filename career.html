@@ -7,6 +7,13 @@
   <title>Career | Gurkaran Singh</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="styles.css">
+  <style>
+    .coursework h4 { margin:24px 0 0; }
+    .coursework details { border-top:1px solid var(--line); }
+    .coursework summary { padding:8px 0; cursor:pointer; }
+    .coursework summary:focus-visible { outline:3px solid var(--accent); outline-offset:4px; }
+    .coursework .experience-list { margin-top:0; }
+  </style>
   <script defer src="script.js"></script>
 </head>
 <body>
@@ -69,11 +76,62 @@
           <p class="entry-meta">January 2025–present · Expected graduation in January 2029</p>
           <h3>York University</h3>
           <p class="role-title">Lassonde School of Engineering · Honours Bachelor of Science in Computer Science</p>
-          <p><strong>GPA</strong> 8.4/9</p>
+          <p><strong>GPA</strong> 8.4/9.0</p>
           <ul class="experience-list">
             <li>$7,500 International Entrance Award for Academic Excellence</li>
             <li>$2,000 Lassonde Entrance Scholarship</li>
           </ul>
+          <div class="coursework">
+            <section aria-labelledby="completed-coursework">
+              <h4 id="completed-coursework" class="role-title">Completed Coursework</h4>
+              <p class="entry-meta">18 courses · 53 academic credits</p>
+              <details>
+                <summary>Computer Science</summary>
+                <ul class="experience-list">
+                  <li><strong>EECS 1001</strong> — Research Directions in Computing</li>
+                  <li><strong>EECS 1012</strong> — Net-centric Introduction to Computing</li>
+                  <li><strong>EECS 1019</strong> — Discrete Math for Computer Science</li>
+                  <li><strong>EECS 1022</strong> — Introduction to Object-Oriented Programming</li>
+                  <li><strong>EECS 2001</strong> — Introduction to the Theory of Computation</li>
+                  <li><strong>EECS 2021</strong> — Computer Organization</li>
+                  <li><strong>EECS 2030</strong> — Advanced Object-Oriented Programming</li>
+                  <li><strong>EECS 2031</strong> — Software Tools</li>
+                </ul>
+              </details>
+              <details>
+                <summary>Mathematics</summary>
+                <ul class="experience-list">
+                  <li><strong>MATH 1013</strong> — Applied Calculus I</li>
+                  <li><strong>MATH 1025</strong> — Applied Linear Algebra</li>
+                  <li><strong>MATH 1090</strong> — Introduction to Logic for Computer Science</li>
+                  <li><strong>MATH 1310</strong> — Integral Calculus with Applications</li>
+                  <li><strong>MATH 2030</strong> — Elementary Probability</li>
+                </ul>
+              </details>
+              <details>
+                <summary>Natural Sciences</summary>
+                <ul class="experience-list">
+                  <li><strong>CHEM 1000</strong> — Chemical Structure</li>
+                  <li><strong>CHEM 1001</strong> — Chemical Dynamics</li>
+                  <li><strong>PHYS 1411</strong> — Physics Fundamentals 1</li>
+                </ul>
+              </details>
+              <details>
+                <summary>Economics</summary>
+                <ul class="experience-list">
+                  <li><strong>ECON 1000</strong> — Introduction to Microeconomics</li>
+                  <li><strong>ECON 1010</strong> — Introduction to Macroeconomics</li>
+                </ul>
+              </details>
+            </section>
+            <details>
+              <summary class="role-title">Current Coursework — Fall 2026</summary>
+              <ul class="experience-list">
+                <li><strong>COOP 2100</strong> — Professional Development for Co-op</li>
+                <li><strong>COOP 2109</strong> — Lassonde Co-op Work-term</li>
+              </ul>
+            </details>
+          </div>
           <div class="artifact-caption">
             <span class="visually-hidden">Lassonde competencies</span>
             <ul class="competency-tags">
