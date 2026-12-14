@@ -76,11 +76,14 @@ footer p { margin:0; }
 .section-body > :first-child { margin-top:0; }
 .section-body > :last-child { margin-bottom:0; }
 .section-body p { max-width:720px; }
-.section-body h3 { color:var(--ink); font-size:22px; line-height:1.3; letter-spacing:-.025em; margin:0 0 10px; }
+.section-body h3, .goal h4 { color:var(--ink); font-size:22px; line-height:1.3; letter-spacing:-.025em; margin:0 0 10px; }
 #smart-goals .section-heading { position:sticky; top:28px; align-self:start; }
 .section-heading .page-links { margin:22px 0 0; flex-direction:column; gap:12px; }
 .progress-note { color:var(--muted); font-size:16px; margin-bottom:30px; }
-.goal h3 span { color:var(--accent); font-weight:650; font-size:15px; margin-right:8px; vertical-align:2px; }
+.goal-group + .goal-group { border-top:1px solid var(--line); margin-top:36px; padding-top:36px; }
+.goal-group h3 { color:var(--accent); font-size:16px; line-height:1.45; letter-spacing:normal; margin-bottom:16px; }
+.goal-group h3 + .goal { scroll-margin-top:4rem; }
+.goal h4 span { color:var(--accent); font-weight:650; font-size:15px; margin-right:8px; vertical-align:2px; }
 .goal > p { margin:10px 0; }
 .goal > p strong { font-size:15px; color:var(--ink); margin-right:6px; }
 .vision-line { font-size:clamp(21px, 2vw, 28px); color:var(--ink); line-height:1.4; font-weight:600; letter-spacing:-.025em; }
@@ -165,6 +168,8 @@ a, footer p { overflow-wrap:anywhere; }
   footer { flex-direction:column; gap:8px; }
 }
 @media (max-width: 560px) {
+  .goal-group h3 + .goal { scroll-margin-top:5rem; }
+  .progress-note { margin-bottom:42px; }
   .site-header, main, footer { width:min(calc(100% - 32px), var(--max)); }
   .section-card { padding:18px 13px 20px; }
   .section-card h2 { margin-top:18px; font-size:16px; }

@@ -8,7 +8,7 @@ This static portfolio introduces prospective co-op employers to my software, dat
 
 1. [Home / About Me](index.html) — introduction, captioned Why Me video, featured YorkU Course Availability Notifier and community involvement
 2. [Career](career.html) — résumé, education, awards, employment, student leadership and technical skills
-3. [Goals](goals.html) — self-assessment, five SMART goals, Module 7 emotional intelligence reflection, Module 8 engineering vision and references
+3. [Goals](goals.html) — self-assessment, six SMART goals, Module 7 emotional intelligence reflection, Module 8 engineering vision and references
 4. [Work Portfolio](work-portfolio.html) — personal learning from an ongoing co-op
 5. [Projects](projects.html) — four projects with individual contributions, links, critiques and lessons
 6. [Contact](contact.html) — email, LinkedIn and GitHub
@@ -17,7 +17,7 @@ The former About Me and Reflections URLs remain available for earlier peer-revie
 
 ## Evidence and privacy
 
-- The SMART tracking period runs from December 4, 2026 to March 31, 2027. Earlier experience is a baseline. Update the progress notes only when there is evidence of new activity.
+- The six SMART goals follow the Module 3 submission in order. Workplace updates, club participation and club leadership are due April 1, 2027. Asking questions in class, starting coursework earlier and weekly initiative are due August 31, 2027. The two classroom goals begin in Summer 2027. Keep the original targets separate from progress notes and record only verified activity.
 - The [notifier](https://www.yorkucourseavailabilitynotifier.online/) screenshots show the signed-out public interface. Approximately 500 students used the service. This figure measures reach. The [Fulltime](https://gurkarangill07.github.io/fulltime/) screenshot shows the Watch tab with demo data. The [240 combinations](https://github.com/gurkarangill07/fulltime/pull/2) were sample checks. The screenshots were captured on December 13, 2026.
 - Keep the original Why Me video, poster and synchronized English captions together. Review any future media for permission to share group photographs and team work.
 - Keep employer materials, internal data, documents, screenshots, code and identifiers private. Obtain supervisor clearance before including any placement work sample. The site contains a general account of my role and learning.
