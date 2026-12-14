@@ -1,49 +1,121 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en-CA">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Gurkaran Singh, York University Computer Science student interested in software development, data engineering, and AI. Explore projects, co-op experience, and professional growth.">
-  <title>Home | Gurkaran Singh</title>
+  <meta name="description" content="Meet Gurkaran Singh, a York University Computer Science student. Watch Why Me, explore the YorkU Course Availability Notifier and see my co-op work and goals.">
+  <title>Home / About Me | Gurkaran Singh</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="styles.css">
   <script defer src="script.js"></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <a class="brand" href="index.html" aria-label="Gurkaran Singh home">
       <span class="brand-mark">GS</span><span>Gurkaran Singh</span>
     </a>
     <button type="button" class="menu-button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-    <nav id="site-nav" class="site-nav" aria-label="Main navigation"><a href="index.html" class="active" aria-current="page">Home</a>
-<a href="about.html">About Me</a>
-<a href="career.html">Career</a>
-<a href="goals.html">Goals &amp; Portfolios</a>
-<a href="reflections.html">Reflections</a>
-<a href="projects.html">Course Projects</a></nav>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="index.html" class="active" aria-current="page">Home / About Me</a>
+      <a href="career.html">Career</a>
+      <a href="goals.html">Goals</a>
+      <a href="work-portfolio.html">Work Portfolio</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
   </header>
-  <main>
-      <section class="hero">
-        <p class="eyebrow">COOP 2100 · ePortfolio</p>
-        <h1>Gurkaran Singh</h1>
-        <p class="lead">Computer Science Student <span>·</span> York University</p>
-        <p class="intro">I’m a Computer Science student at York University interested in software development, data engineering, and AI. This portfolio gives potential co-op employers a view of my contributions, project results, and approach to learning. My Section 3 updates connect those experiences to practical goals, honest self-assessment, and software that makes people’s lives easier.</p>
+  <main id="main">
+    <section class="hero" id="about-me" aria-labelledby="about-title">
+      <div class="hero-copy">
+        <p class="eyebrow">01 · Home / About Me · COOP 2100</p>
+        <h1 id="about-title">Gurkaran Singh</h1>
+        <p class="lead">Computer Science <span>·</span> York University</p>
+        <p class="intro" id="bio-title">I’m pursuing an Honours BSc in Computer Science at York’s Lassonde School of Engineering and expect to graduate in January 2029. I’m a Data Engineering &amp; Agentic AI co-op student at Northbridge Financial. I want to build software and data systems that make everyday tasks easier.</p>
+        <p class="intro">This portfolio shows co-op employers what I built with my teams and what I’d improve. Start with the <a href="#featured-project">YorkU Course Availability Notifier</a>.</p>
         <div class="hero-links">
-          <a class="button" href="goals.html">Explore my goals &amp; growth <span aria-hidden="true">→</span></a>
+          <a class="button" href="career.html#resume">View my résumé <span aria-hidden="true">→</span></a>
+          <a href="https://www.linkedin.com/in/gurkaransingh007/">LinkedIn</a>
+          <a href="https://github.com/gurkarangill07">GitHub</a>
         </div>
-      </section>
-      <section class="overview" aria-label="Portfolio sections">
-        <a class="section-card" href="about.html"><span>01</span><h2>About Me</h2><p>Professional identity and development.</p></a>
-        <a class="section-card" href="career.html"><span>02</span><h2>Career</h2><p>Career development and experience.</p></a>
-        <a class="section-card" href="goals.html"><span>03</span><h2>Goals &amp; Portfolios</h2><p>SMART goals and my Northbridge work portfolio.</p></a>
-        <a class="section-card" href="reflections.html"><span>04</span><h2>Reflections</h2><p>Co-op learning and my vision as an engineer.</p></a>
-        <a class="section-card" href="projects.html"><span>05</span><h2>Course Projects</h2><p>Four projects, supporting evidence, and lessons for future work.</p></a>
-      </section>
-    </main>
+      </div>
+      <div class="video-intro" id="why-me">
+        <figure class="video-artifact">
+          <video class="video-player" controls playsinline preload="metadata" poster="assets/why-me-poster.jpg" width="960" height="540" aria-label="Why Me — Gurkaran Singh" aria-describedby="video-caption">
+            <source src="assets/why-me.mp4" type="video/mp4">
+            <track kind="captions" label="English" srclang="en" src="assets/why-me.en.vtt">
+            <a href="assets/why-me.mp4">Watch the Why Me video</a>.
+          </video>
+          <figcaption id="video-caption">
+            <h2 id="video-title">Why Me <span>· 1 min 58 sec · CC</span></h2>
+            <a href="assets/why-me.mp4">Open video (MP4)</a>
+          </figcaption>
+        </figure>
+        <div class="artifact-caption">
+          <span class="visually-hidden">Lassonde competencies</span>
+          <ul class="competency-tags">
+            <li>Communication Skills</li>
+            <li>Professionalism</li>
+          </ul>
+          <p>In this video, I trace my interest in software from my first computer to my first co-op. Recording it taught me to choose details that matter to an employer. In interviews, I’ll connect that story to a specific problem I helped solve.</p>
+        </div>
+      </div>
+    </section>
+    <section id="featured-project" class="feature" aria-labelledby="featured-title">
+      <div class="section-body">
+        <p class="eyebrow">Featured project</p>
+        <h2 id="featured-title">YorkU Course Availability Notifier</h2>
+        <p><strong>Approximately 500 students</strong> have used our notifier to track course sections. It emails them when a seat opens so they can stop refreshing the schedule.</p>
+        <p>I built the seat monitor, the database and the queue that retries failed alerts. A teammate handled email delivery.</p>
+        <div class="hero-links">
+          <a class="button" href="projects.html#yorku-notifier">Read the project entry <span aria-hidden="true">→</span></a>
+          <a href="https://www.yorkucourseavailabilitynotifier.online/">Open the live app</a>
+        </div>
+        <div class="artifact-caption">
+          <span class="visually-hidden">Lassonde competencies</span>
+          <ul class="competency-tags">
+            <li>Knowledge Base for Engineering</li>
+            <li>Design</li>
+          </ul>
+          <p>Designing the queue taught me why it matters to record which alerts have already gone out. If a check runs twice, the student should still get just one email. I want to solve more reliability problems like this in data engineering.</p>
+        </div>
+      </div>
+      <figure class="project-shot">
+        <a href="assets/yorku-tracking.png" aria-label="Enlarge the YorkU notifier screenshot"><img src="assets/yorku-tracking.png" width="1128" height="1072" alt="The notifier asks for an email address before enabling course tracking."></a>
+        <figcaption>The live app’s sign-in and course tracking form.</figcaption>
+      </figure>
+    </section>
+    <nav class="overview" aria-label="Portfolio contents">
+      <a class="section-card" href="#why-me"><span>01</span><h2>Home / About Me</h2><p>My introduction and Why Me video.</p></a>
+      <a class="section-card" href="career.html"><span>02</span><h2>Career</h2><p>Education, experience, skills and résumé.</p></a>
+      <a class="section-card" href="goals.html"><span>03</span><h2>Goals</h2><p>Five SMART goals, emotional intelligence and my vision.</p></a>
+      <a class="section-card" href="work-portfolio.html"><span>04</span><h2>Work Portfolio</h2><p>How I handle technical work and feedback.</p></a>
+      <a class="section-card" href="projects.html"><span>05</span><h2>Projects</h2><p>Four projects, live demos and code contributions.</p></a>
+      <a class="section-card" href="contact.html"><span>06</span><h2>Contact</h2><p>Email, LinkedIn and GitHub.</p></a>
+    </nav>
+    <section id="community" class="content-section" aria-labelledby="community-title">
+      <div class="section-heading">
+        <p class="eyebrow">Beyond the classroom</p>
+        <h2 id="community-title">Community &amp; leadership</h2>
+      </div>
+      <div class="section-body">
+        <p>At York, I’ve taken on an orientation leadership role and prepared event information for the <a href="career.html#ica">Indian Cultural Association</a>. I’ve also recorded decisions for <a href="career.html#unyes">UNYES</a> and written onboarding material for <a href="career.html#enactus">Enactus York’s Liftaid team</a>.</p>
+        <div class="artifact-caption">
+          <span class="visually-hidden">Lassonde competencies</span>
+          <ul class="competency-tags">
+            <li>Individual and Teamwork</li>
+            <li>Communication Skills</li>
+          </ul>
+          <p>Writing for new volunteers taught me to look for the step that an experienced teammate might leave out. I want to bring that same care to technical handoffs so someone else can pick up my work.</p>
+        </div>
+      </div>
+    </section>
+    <p class="source-note">Lassonde competency tags follow the <a href="goals.html#references">COOP 2100 manual</a> (Ghalayini, 2026a, pp. 7–8).</p>
+  </main>
   <footer>
-    <p>Gurkaran Singh <span>·</span> COOP 2100 ePortfolio</p>
+    <p><a href="index.html">Home</a> <span>·</span> Gurkaran Singh <span>·</span> COOP 2100</p>
     <p><a href="mailto:gurkarangill1234@gmail.com">gurkarangill1234@gmail.com</a></p>
-    <p class="muted">Last updated <time datetime="2026-12-04">December 4, 2026</time></p>
+    <p class="muted">Last updated <time datetime="2026-12-13">December 13, 2026</time></p>
   </footer>
 </body>
 </html>

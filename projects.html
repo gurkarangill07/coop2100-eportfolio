@@ -1,138 +1,159 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en-CA">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Gurkaran Singh’s selected course and side projects, individual contributions, results, and public artifacts.">
-  <title>Course Projects | Gurkaran Singh</title>
+  <meta name="description" content="Explore Gurkaran Singh’s YorkU Course Availability Notifier, Fulltime, AI Posture Corrector and Analyzer, and Dental Appointment Booking System.">
+  <title>Projects | Gurkaran Singh</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="styles.css">
   <script defer src="script.js"></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <a class="brand" href="index.html" aria-label="Gurkaran Singh home">
       <span class="brand-mark">GS</span><span>Gurkaran Singh</span>
     </a>
     <button type="button" class="menu-button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-    <nav id="site-nav" class="site-nav" aria-label="Main navigation"><a href="index.html">Home</a>
-<a href="about.html">About Me</a>
-<a href="career.html">Career</a>
-<a href="goals.html">Goals &amp; Portfolios</a>
-<a href="reflections.html">Reflections</a>
-<a href="projects.html" class="active" aria-current="page">Course Projects</a></nav>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home / About Me</a>
+      <a href="career.html">Career</a>
+      <a href="goals.html">Goals</a>
+      <a href="work-portfolio.html">Work Portfolio</a>
+      <a href="projects.html" class="active" aria-current="page">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
   </header>
-  <main>
-      <section class="page-intro content-intro">
-        <p class="eyebrow">05 · Course Projects</p>
-        <h1>Course Projects</h1>
-        <p>Selected course and side projects, with my contributions, verified results, and reflections on how I can build better software.</p>
-      </section>
-      <nav class="page-links" aria-label="Projects">
-        <a href="#fulltime">Fulltime</a>
-        <a href="#yorku-notifier">YorkU Notifier</a>
-        <a href="#posture-corrector">AI Posture Corrector</a>
-        <a href="#dental-booking">Dental Appointment Booking</a>
-      </nav>
-      <section id="fulltime" class="content-section" aria-labelledby="fulltime-title">
-        <div class="section-heading">
-          <p class="eyebrow">July 2026 · Hackathon prototype</p>
-          <h2 id="fulltime-title">Fulltime</h2>
+  <main id="main">
+    <section class="page-intro content-intro" aria-labelledby="projects-title">
+      <p class="eyebrow">05 · Projects</p>
+      <h1 id="projects-title">Projects</h1>
+      <p>I built these projects with classmates and teammates. Each one changed how I judge whether a feature helps the person using it.</p>
+    </section>
+    <nav class="page-links" aria-label="Project index">
+      <a href="#yorku-notifier">YorkU Notifier</a>
+      <a href="#fulltime">Fulltime</a>
+      <a href="#posture-corrector">AI Posture Corrector</a>
+      <a href="#dental-booking">Dental Appointment Booking</a>
+    </nav>
+    <section id="yorku-notifier" class="content-section project" aria-labelledby="yorku-notifier-title">
+      <div class="section-heading">
+        <p class="eyebrow">March 2026 · Student tool</p>
+        <h2 id="yorku-notifier-title">YorkU Course Availability Notifier</h2>
+        <figure class="project-shot">
+          <a href="assets/yorku-notifier.png" aria-label="Enlarge the YorkU notifier screenshot"><img src="assets/yorku-notifier.png" width="1128" height="1520" alt="The signed-out YorkU notifier shows email sign-in, course tracking, an empty course list and notification history." loading="lazy"></a>
+          <figcaption>The public notifier before sign-in. Students verify an email address before adding a course.</figcaption>
+        </figure>
+      </div>
+      <div class="section-body">
+        <p class="role-title">An email alert for students waiting for a course seat.</p>
+        <p>I built the seat monitor, connected the API to the web interface and designed the database and passwordless sign-in flow. I also built the queue that retries failed notifications and guards against duplicates. My teammates contributed email delivery, course validation and updates to the tracking interface. <strong>Approximately 500 students</strong> have used the tool.</p>
+        <p class="entry-meta">JavaScript, Node.js, Express, Playwright and PostgreSQL.</p>
+        <div class="contact-links">
+          <a href="https://www.yorkucourseavailabilitynotifier.online/">Open the live notifier</a>
+          <a href="https://github.com/gurkarangill07/YorkU-Course-Availability-Notifier#contributors">Source and contributor credits</a>
         </div>
-        <div class="section-body">
-          <p>Fulltime helps football fans find compatible people and choose where to watch a match together.</p>
-          <ul class="experience-list">
-            <li><strong>Technologies</strong> TypeScript, Vite, HTML, and CSS.</li>
-            <li><strong>My contribution</strong> Built the questionnaire and weighted compatibility scoring. Added fixture data and ranked Toronto venues by the match and viewer preferences.</li>
-            <li><strong>Result</strong> The prototype recommends fan matches from quiz answers and suggests venues for upcoming fixtures. I checked the venue ranking across 240 sample fixture/profile combinations.</li>
+        <h3>What I’d change</h3>
+        <p>Reaching students matters, but the user count tells me little about uptime or delivery speed. I’d measure the time from a seat opening to delivery under a realistic load, then simulate failed checks and failed deliveries to see whether retries miss or duplicate an alert. I’d watch students sign in and add a course, then ask how they know tracking is active and what they’d do after an error.</p>
+        <div class="artifact-caption">
+          <span class="visually-hidden">Lassonde competencies</span>
+          <ul class="competency-tags">
+            <li>Problem Analysis</li>
+            <li>Use of Engineering Tools</li>
+            <li>Individual and Teamwork</li>
           </ul>
-          <p class="contact-links"><a href="https://gurkarangill07.github.io/fulltime/">Try the Fulltime demo</a><a href="https://github.com/gurkarangill07/fulltime/pull/1">Matching pull request</a><a href="https://github.com/gurkarangill07/fulltime/pull/2">Venue recommendations pull request</a></p>
-          <p><strong>Reflection</strong> Building the questionnaire and scoring rules taught me how subjective preferences become design decisions. The 240 sample combinations helped me check venue-ranking behaviour, but they do not establish whether real fans find the recommendations useful. As I pursue software development and AI, I want to validate the assumptions behind a recommendation as carefully as its implementation.</p>
-          <p><strong>What I would improve</strong> Next time, I would test the matching recommendations with real users, ask why they accepted or rejected a match, and use that feedback to revisit the questionnaire and scoring weights. I would compare expected and actual preferences before treating the recommendations as validated.</p>
-          <div class="artifact-caption">
-            <ul class="competency-tags" aria-label="Lassonde competency tags">
-              <li>Problem Analysis</li><li>Use of Engineering Tools</li><li>Individual and Teamwork</li>
-            </ul>
-            <p>I turned fan preferences into scoring rules, used TypeScript to implement and check the logic, and integrated my changes into the team prototype through merged pull requests.</p>
-          </div>
+          <p>I used Playwright to check seats and PostgreSQL to track changes. Working with a teammate on the handoff to email delivery taught me to follow an event all the way to the inbox. That’s how I want to assess reliability in future data systems.</p>
         </div>
-      </section>
-      <section id="yorku-notifier" class="content-section" aria-labelledby="yorku-notifier-title">
-        <div class="section-heading">
-          <p class="eyebrow">March 2026 · Student tool</p>
-          <h2 id="yorku-notifier-title">YorkU Course Availability Notifier</h2>
+      </div>
+    </section>
+    <section id="fulltime" class="content-section project" aria-labelledby="fulltime-title">
+      <div class="section-heading">
+        <p class="eyebrow">July 2026 · Hackathon prototype</p>
+        <h2 id="fulltime-title">Fulltime</h2>
+        <figure class="project-shot">
+          <a href="assets/fulltime-watch.png" aria-label="Enlarge the Fulltime screenshot"><img src="assets/fulltime-watch.png" width="860" height="1700" alt="Fulltime’s Watch tab ranks Toronto venues for a sample France versus England match and explains each score." loading="lazy"></a>
+          <figcaption>Fulltime’s Watch tab ranks venues using a sample fixture and profile. The prototype calculates the fit percentages.</figcaption>
+        </figure>
+      </div>
+      <div class="section-body">
+        <p class="role-title">A hackathon prototype that matches football fans and suggests Toronto venues for a game.</p>
+        <p>I wrote the questionnaire and weighted compatibility rules, added fixtures and ranked Toronto venues by the match and each fan’s preferences. I checked the ranking across <strong>240 sample fixture and profile combinations</strong>. The team integrated this work through two merged pull requests.</p>
+        <p class="entry-meta">TypeScript, Vite, HTML and CSS.</p>
+        <div class="contact-links">
+          <a href="https://gurkarangill07.github.io/fulltime/">Try the Fulltime demo</a>
+          <a href="https://github.com/gurkarangill07/fulltime/pull/1">Matching logic and quiz</a>
+          <a href="https://github.com/gurkarangill07/fulltime/pull/2">Venue ranking and 240 checks</a>
         </div>
-        <div class="section-body">
-          <p>The notifier helps York University students track course sections and get an email when a seat opens.</p>
-          <ul class="experience-list">
-            <li><strong>Technologies</strong> JavaScript, Node.js, Express, Playwright, and PostgreSQL.</li>
-            <li><strong>My contribution</strong> Built the seat monitor, connected the API to the web interface, designed the database and sign-in flow, and built the queue for notification retries and duplicate prevention. A teammate implemented email delivery.</li>
-            <li><strong>Result</strong> The tool reached <strong>approximately 500 student users</strong> and gave them a way to monitor availability without repeatedly checking the schedule.</li>
+        <h3>What I’d change</h3>
+        <p>The checks showed me how the rankings behaved. I still don’t know whether two fans would actually choose the same place. I’d ask fans to pick a venue before showing them the ranking, then use their reasons for accepting or rejecting a suggestion to revise the questions and weights.</p>
+        <div class="artifact-caption">
+          <span class="visually-hidden">Lassonde competencies</span>
+          <ul class="competency-tags">
+            <li>Design</li>
+            <li>Investigation</li>
           </ul>
-          <p class="contact-links"><a href="https://www.yorkucourseavailabilitynotifier.online/">Open the YorkU Notifier</a><a href="https://github.com/gurkarangill07/YorkU-Course-Availability-Notifier#contributors">Source code and contributor credits</a></p>
-          <p><strong>Reflection</strong> Connecting monitoring, database records, and notification retries taught me to think about the whole path from a seat change to a useful alert. Reaching approximately 500 student users makes reliability and clear communication especially relevant; the user count alone does not demonstrate uptime or notification speed. This project connects my software and data engineering goals to a practical problem students face.</p>
-          <p><strong>What I would improve</strong> I would evaluate scalability with realistic monitoring and queue workloads, test recovery from failed checks and email delivery, and review retry and duplicate-prevention behaviour. I would also ask students to try the sign-in and course-tracking flow so I could improve status messages, error recovery, and the overall user experience.</p>
-          <div class="artifact-caption">
-            <ul class="competency-tags" aria-label="Lassonde competency tags">
-              <li>Problem Analysis</li><li>Use of Engineering Tools</li><li>Individual and Teamwork</li>
-            </ul>
-            <p>I identified where manual checks could be automated, used Playwright and PostgreSQL to track seat availability, and coordinated the notification workflow with a teammate.</p>
-          </div>
+          <p>Turning preferences into a score forced me to decide how much each answer should count. I learned to check both the calculation and the assumptions behind it. In future AI projects, I’ll ask users which preferences I overlooked.</p>
         </div>
-      </section>
-      <section id="posture-corrector" class="content-section" aria-labelledby="posture-corrector-title">
-        <div class="section-heading">
-          <p class="eyebrow">February 2026 · Team prototype</p>
-          <h2 id="posture-corrector-title">AI Posture Corrector and Analyzer</h2>
+      </div>
+    </section>
+    <section id="posture-corrector" class="content-section project" aria-labelledby="posture-corrector-title">
+      <div class="section-heading">
+        <p class="eyebrow">February 2026 · Team prototype</p>
+        <h2 id="posture-corrector-title">AI Posture Corrector and Analyzer</h2>
+      </div>
+      <div class="section-body">
+        <p class="role-title">A team prototype that combines webcam monitoring, a posture dashboard and a local AI coach.</p>
+        <p>I proposed the concept and built the score display, automatic time updates and reminders. I also connected the coaching interface to my teammates’ APIs. The dashboard code shows how I displayed the readings.</p>
+        <p class="entry-meta">Next.js, React, TypeScript, Python, OpenCV, MediaPipe and Ollama.</p>
+        <div class="contact-links">
+          <a href="https://github.com/OmidRahmanian/AI-Posture-Corrector-and-Analyzer#gurkarangill07">Team credits and my role</a>
+          <a href="https://github.com/OmidRahmanian/AI-Posture-Corrector-and-Analyzer/blob/49d8a7b4041e8c1b915bb7eadeee477c8b4e0742/components/features/stats-dashboard.tsx">Dashboard code for scores and timing</a>
         </div>
-        <div class="section-body">
-          <p>This prototype uses a webcam to monitor posture and presents feedback in a web dashboard.</p>
-          <ul class="experience-list">
-            <li><strong>Technologies</strong> Next.js, React, TypeScript, Python, OpenCV, MediaPipe, and Ollama.</li>
-            <li><strong>My contribution</strong> Proposed the concept, implemented frontend features for score display, timing, and reminders, and connected the AI coach interface to backend APIs.</li>
-            <li><strong>Result</strong> The team integrated webcam monitoring, a posture dashboard, and a local AI coach into one prototype.</li>
+        <h3>What I’d change</h3>
+        <p>The interface can show a score even when the detector is wrong. With consent, I’d compare its output with consistently labelled examples across different lighting conditions and camera positions. I’d record misses and false alarms, retain only what the evaluation needs and make uncertainty visible to the user.</p>
+        <div class="artifact-caption">
+          <span class="visually-hidden">Lassonde competencies</span>
+          <ul class="competency-tags">
+            <li>Use of Engineering Tools</li>
+            <li>Individual and Teamwork</li>
           </ul>
-          <p class="contact-links"><a href="https://github.com/OmidRahmanian/AI-Posture-Corrector-and-Analyzer#gurkarangill07">Project source and contribution credits</a></p>
-          <p class="caption">Supporting artifact: the public <a href="https://github.com/OmidRahmanian/AI-Posture-Corrector-and-Analyzer/blob/49d8a7b4041e8c1b915bb7eadeee477c8b4e0742/components/features/stats-dashboard.tsx">dashboard source</a> shows the score display and updating time labels. This source artifact supports the interface description; it is not a measurement of detection accuracy.</p>
-          <p><strong>Reflection</strong> Integrating frontend features with teammates’ APIs taught me that useful AI software depends on clear interfaces between components and understandable feedback for the user. A working dashboard demonstrates integration, while trustworthy posture feedback also requires evaluating the detector. That distinction matters to my interest in responsible AI and software development.</p>
-          <p><strong>What I would improve</strong> I would evaluate detection accuracy under different lighting conditions and camera positions, comparing the detector’s output with consistently labelled examples. I would document missed and incorrect detections, communicate uncertainty in the interface, and use the findings to improve feedback. I would obtain consent before collecting any evaluation images and retain only what the evaluation needs.</p>
-          <div class="artifact-caption">
-            <ul class="competency-tags" aria-label="Lassonde competency tags">
-              <li>Use of Engineering Tools</li><li>Individual and Teamwork</li>
-            </ul>
-            <p>I used React and TypeScript to present the team’s detector and coaching features through one interface.</p>
-          </div>
+          <p>Connecting the React interface to the team’s APIs taught me that a polished display can make a number look more certain than it is. In future AI work, I want users to understand the limits of a prediction before acting on it.</p>
         </div>
-      </section>
-      <section id="dental-booking" class="content-section" aria-labelledby="dental-booking-title">
-        <div class="section-heading">
-          <p class="eyebrow">April 2025 · EECS 1012 team project</p>
-          <h2 id="dental-booking-title">Dental Appointment Booking System</h2>
+      </div>
+    </section>
+    <section id="dental-booking" class="content-section project" aria-labelledby="dental-booking-title">
+      <div class="section-heading">
+        <p class="eyebrow">April 2025 · EECS 1012 team project</p>
+        <h2 id="dental-booking-title">Dental Appointment Booking System</h2>
+      </div>
+      <div class="section-body">
+        <p class="role-title">A web application for exploring dental services and booking appointments.</p>
+        <p>I built interactive service details and contributed dark mode and layout fixes. The team merged both changes. Users could expand information about a service and switch the display theme.</p>
+        <p class="entry-meta">HTML, CSS, JavaScript and Node.js.</p>
+        <div class="contact-links">
+          <a href="https://github.com/davecao2k5/LE-EECS1012-FINAL-PROJECT/pull/19">Service details pull request</a>
+          <a href="https://github.com/davecao2k5/LE-EECS1012-FINAL-PROJECT/pull/33">Dark mode and layout pull request</a>
         </div>
-        <div class="section-body">
-          <p>Our course project let users browse dental services and book appointments through a web interface.</p>
-          <ul class="experience-list">
-            <li><strong>Technologies</strong> HTML, CSS, and JavaScript in a Node.js application.</li>
-            <li><strong>My contribution</strong> Built interactive service details and contributed dark mode and layout changes.</li>
-            <li><strong>Result</strong> Both changes were merged into the team application, allowing users to expand service information and switch the display theme.</li>
+        <h3>What I’d change</h3>
+        <p>I’d watch first-time users try to book an appointment, then check keyboard navigation, focus indicators, screen-reader labels and contrast in both themes. I’d also test invalid information, conflicting appointments and the confirmation step. A working theme switch alone can’t tell me whether someone can finish booking.</p>
+        <div class="artifact-caption">
+          <span class="visually-hidden">Lassonde competencies</span>
+          <ul class="competency-tags">
+            <li>Design</li>
+            <li>Use of Engineering Tools</li>
+            <li>Individual and Teamwork</li>
           </ul>
-          <p class="contact-links"><a href="https://github.com/davecao2k5/LE-EECS1012-FINAL-PROJECT/pull/19">Service details pull request</a><a href="https://github.com/davecao2k5/LE-EECS1012-FINAL-PROJECT/pull/33">Dark mode and layout pull request</a></p>
-          <p><strong>Reflection</strong> Implementing expandable service details and theme changes taught me how small interface decisions affect access to information. Working through shared pull requests also gave me experience fitting my contribution into a team application. This supports my goal of building software that people can understand and use with confidence.</p>
-          <p><strong>What I would improve</strong> I would test the booking flow with people unfamiliar with the interface and use their feedback to simplify confusing steps. I would check keyboard navigation, visible focus, screen-reader labels, and colour contrast in both themes. I would also test invalid input, appointment conflicts, and confirmation states rather than relying only on the intended path through the application.</p>
-          <div class="artifact-caption">
-            <ul class="competency-tags" aria-label="Lassonde competency tags">
-              <li>Use of Engineering Tools</li><li>Individual and Teamwork</li>
-            </ul>
-            <p>I used JavaScript and CSS to implement UI changes and submitted them through the team’s shared GitHub workflow.</p>
-          </div>
+          <p>I used JavaScript and CSS to change how people find service information in a shared application. Contributing through pull requests taught me to consider how a change on one page affects the next step. That’s the perspective I want to bring to accessible interface design.</p>
         </div>
-      </section>
-      <p class="source-note">Competency names follow the COOP 2100 ePortfolio Tool Instruction Manual, Fall 2026, pages 7–8.</p>
-    </main>
+      </div>
+    </section>
+    <p class="source-note">Lassonde competency tags follow the <a href="goals.html#references">COOP 2100 manual</a> (Ghalayini, 2026a, pp. 7–8).</p>
+  </main>
   <footer>
-    <p>Gurkaran Singh <span>·</span> COOP 2100 ePortfolio</p>
+    <p><a href="index.html">Home</a> <span>·</span> Gurkaran Singh <span>·</span> COOP 2100</p>
     <p><a href="mailto:gurkarangill1234@gmail.com">gurkarangill1234@gmail.com</a></p>
-    <p class="muted">Last updated <time datetime="2026-12-04">December 4, 2026</time></p>
+    <p class="muted">Last updated <time datetime="2026-12-13">December 13, 2026</time></p>
   </footer>
 </body>
 </html>
